@@ -17,8 +17,8 @@ I build **tools for AI coding agents** and the **infrastructure** underneath the
   <sub>Node.js · MCP · SQLite · Cloudflare Tunnel</sub>
 - **MySSH: zero-trust SSH access platform.** A NestJS backend acts as an SSH certificate authority and issues 5-minute, node-scoped certificates. It handles multi-tenant orgs, 4-tier RBAC, per-node ACLs, TOTP, and a WebSocket SSH tunnel that rechecks access every 30 seconds, plus port forwarding and an AES-256-GCM vault with Shamir seal/unseal. It has two clients: the CLI above and a React dashboard with an in-browser terminal.
   <sub>NestJS · Prisma · ssh2 · WebSockets · React · xterm.js</sub>
-- **EZNotify: multi-tenant notification infrastructure.** NestJS microservices in a Turborepo: an API for events, templates, channels and providers; a RabbitMQ task queue; email and push consumers with pluggable providers; and a gRPC rate limiter for per-provider throughput. It uses Redis caching, has a Next.js dashboard, and deploys to Azure Kubernetes Service.
-  <sub>NestJS · RabbitMQ · gRPC · Redis · Next.js · AKS</sub>
+- **EZNotify: multi-tenant notification infrastructure** (co-built). I built the delivery pipeline: an events router, RabbitMQ/Kafka consumers for email and push with pluggable providers, and a gRPC rate limiter that controls per-provider throughput. My teammate built the API and the Next.js dashboard. It runs on Azure Kubernetes Service.
+  <sub>NestJS · RabbitMQ · Kafka · gRPC · Redis · AKS</sub>
 
 Most of my day-to-day work is private client work at [Avyukt Labs](https://github.com/AVYUKT-TECH-LABS).
 
