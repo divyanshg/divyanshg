@@ -1,10 +1,22 @@
-<h1 align="center">Hi 👋, I'm Divyansh Gupta</h1>
-<h3 align="center">A passionate fullstack developer from India</h3>
+### Hi, I'm Divyansh 👋
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=divyanshg&label=Profile%20views&color=0e75b6&style=flat" alt="divyanshg" /> </p>
+Full-stack and infrastructure engineer. I build backend systems, developer tooling and mobile apps, mostly in **TypeScript, NestJS, React Native and Python**, and I run my own homelab for everything in between.
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=divyanshg&count_private=true" alt="divyanshg" /></a> </p>
+#### Selected work
 
-![](https://github-readme-stats.vercel.app/api?username=divyanshg&theme=github_dark_dimmed&hide_border=false&include_all_commits=true&count_private=true)
-![](https://nirzak-streak-stats.vercel.app/?user=divyanshg&theme=github_dark_dimmed&hide_border=false)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=divyanshg&theme=github_dark_dimmed&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+| Project | What it is | Stack |
+|---|---|---|
+| **[myssh](https://github.com/divyanshg/myssh-cli)** | Zero-trust SSH access: 5-minute ephemeral certificates from a central CA, org RBAC, per-node ACLs, TOTP, plus an encrypted secrets vault. Published on npm as [`@avtl/myssh`](https://www.npmjs.com/package/@avtl/myssh). | Node.js, SSH CA, WebSockets |
+| **[revcal](https://github.com/divyanshg/revcal)** | Revenue metrics service that guarantees the summary and breakdown views always agree, and keeps unmapped payment statuses from silently counting as revenue. | Node.js, Postgres, Stripe |
+| **[mini-ansible](https://github.com/divyanshg/mini-ansible)** | Ansible-style provisioning over SSH: YAML playbooks, inventory groups, loops, `become`, parallel execution across hosts. | Python, Paramiko |
+| **[pk-backend](https://github.com/divyanshg/pk-backend)** | E-commerce API for a paint & hardware store: catalogue, shade pricing, coupons, orders, OTP auth, S3 uploads. | NestJS, Prisma, Postgres |
+
+Most of my day-to-day work is private client work at [Avyukt Labs](https://github.com/AVYUKT-TECH-LABS).
+
+#### Tools I reach for
+
+TypeScript · Node.js · NestJS · React Native / Expo · Python · PostgreSQL · Prisma · Docker · Linux · AWS
+
+#### Find me
+
+🌐 [divyansh21.vercel.app](https://divyansh21.vercel.app) · ✉️ divyanshg809@gmail.com
