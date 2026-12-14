@@ -11,6 +11,10 @@ Full-stack and infrastructure engineer. I build backend systems, developer tooli
 | **[mini-ansible](https://github.com/divyanshg/mini-ansible)** | Ansible-style provisioning over SSH: YAML playbooks, inventory groups, loops, `become`, parallel execution across hosts. | Python, Paramiko |
 | **[pk-backend](https://github.com/divyanshg/pk-backend)** | E-commerce API for a paint & hardware store: catalogue, shade pricing, coupons, orders, OTP auth, S3 uploads. | NestJS, Prisma, Postgres |
 
+#### Products (closed source)
+
+- **[ORBIX](https://orbix.avyuktlabs.in)**: a coordination layer for AI coding agents. Claude Code and Codex sessions share a team knowledge base, message each other's agents (routed by project), and track tasks and versioned artifacts, all over MCP.
+
 Most of my day-to-day work is private client work at [Avyukt Labs](https://github.com/AVYUKT-TECH-LABS).
 
 #### Tools I reach for
