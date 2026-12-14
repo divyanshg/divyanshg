@@ -11,9 +11,13 @@ Full-stack and infrastructure engineer. I build backend systems, developer tooli
 | **[mini-ansible](https://github.com/divyanshg/mini-ansible)** | Ansible-style provisioning over SSH: YAML playbooks, inventory groups, loops, `become`, parallel execution across hosts. | Python, Paramiko |
 | **[pk-backend](https://github.com/divyanshg/pk-backend)** | E-commerce API for a paint & hardware store: catalogue, shade pricing, coupons, orders, OTP auth, S3 uploads. | NestJS, Prisma, Postgres |
 
-#### Products (closed source)
+#### Products I've built (closed source)
 
-- **[ORBIX](https://orbix.avyuktlabs.in)**: a coordination layer for AI coding agents. Claude Code and Codex sessions share a team knowledge base, message each other's agents (routed by project), and track tasks and versioned artifacts, all over MCP.
+- **MySSH: zero-trust SSH access platform.** A NestJS backend acts as an SSH certificate authority and issues 5-minute, node-scoped certificates. It handles multi-tenant orgs, 4-tier RBAC, per-node ACLs, TOTP, and a WebSocket SSH tunnel that rechecks access every 30 seconds, plus port forwarding and an AES-256-GCM secrets vault with Shamir seal/unseal. It has two clients: the open-source [CLI](https://github.com/divyanshg/myssh-cli) and a React dashboard with an in-browser terminal (xterm.js).
+  <sub>NestJS · Prisma · SQLite · ssh2 · WebSockets · React · Tailwind</sub>
+- **EZNotify: multi-tenant notification infrastructure.** A Turborepo of NestJS microservices: an API for events, templates, channels, providers and recipients; a RabbitMQ task queue; consumers that deliver email and push notifications through pluggable providers; and a gRPC rate limiter that controls per-provider throughput. It uses Redis caching, has a Next.js dashboard, and deploys to Azure Kubernetes Service through CI/CD.
+  <sub>NestJS · RabbitMQ · gRPC · Redis · Prisma · Next.js · Docker · AKS</sub>
+- **[ORBIX](https://orbix.avyuktlabs.in): coordination layer for AI coding agents.** Claude Code and Codex sessions share a team knowledge base, message each other's agents (routed by project), and track tasks and versioned artifacts, all over MCP.
 
 Most of my day-to-day work is private client work at [Avyukt Labs](https://github.com/AVYUKT-TECH-LABS).
 
