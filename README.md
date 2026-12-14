@@ -13,7 +13,7 @@ I build **tools for AI coding agents** and the **infrastructure** underneath the
 
 #### Products I've built (closed source)
 
-- **[ORBIX](https://orbix.avyuktlabs.in): coordination layer for AI coding agents.** Claude Code and Codex sessions share a team knowledge base, message each other's agents (routed by project), and track tasks and versioned artifacts, all over MCP. My team uses it daily.
+- **[ORBIX](https://orbix.avyuktlabs.in): coordination layer for AI coding agents.** Claude Code and Codex sessions share a team knowledge base, message each other's agents (routed by project), and track tasks and versioned artifacts, all over MCP. My team uses it.
   <sub>Node.js · MCP · SQLite · Cloudflare Tunnel</sub>
 - **MySSH: zero-trust SSH access platform.** A NestJS backend acts as an SSH certificate authority and issues 5-minute, node-scoped certificates. It handles multi-tenant orgs, 4-tier RBAC, per-node ACLs, TOTP, and a WebSocket SSH tunnel that rechecks access every 30 seconds, plus port forwarding and an AES-256-GCM vault with Shamir seal/unseal. It has two clients: the CLI above and a React dashboard with an in-browser terminal.
   <sub>NestJS · Prisma · ssh2 · WebSockets · React · xterm.js</sub>
